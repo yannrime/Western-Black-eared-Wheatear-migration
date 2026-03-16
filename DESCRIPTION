@@ -1,0 +1,27 @@
+Package: Geolocator Data Package: Western Black-eared Wheatear migration
+Title: Geolocator Data Package: Western Black-eared Wheatear migration
+URL: https://www.zenodo.org/10.5281/zenodo.18755138
+Description: Data and analyses of Western Black-eared Wheatears from Spain
+Authors@R: 
+    person("Yann", "Rime", , "yannrime@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0005-7264-6753"))
+    person("Marc", "Illa", , "marc.illa@ornitologia.cat", role = c("aut"),
+           comment = c(ORCID = "0009-0005-7264-6753"))
+License: CC BY 4.0
+Version: 1.2
+Depends: 
+    R (>= 3.5.0)
+Imports: 
+    GeoPressureR,
+    ggplot2,
+    config,
+    knitr,
+    plotly,
+    rmarkdown
+Remotes: 
+    rafnuss/GeoPressureR
+VignetteBuilder: 
+    knitr
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2

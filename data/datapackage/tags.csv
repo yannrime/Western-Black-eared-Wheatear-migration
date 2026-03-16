@@ -1,0 +1,4 @@
+tag_id,datapackage_id,ring_number,scientific_name,manufacturer,model,firmware,weight,attachment_type,readout_method,tag_comments
+XEB4,,C099312,Oenanthe hispanica,Lund,CanMove,,0.8,leg harness|material:cord|attachment:tubes,tag-retrieval,
+XEBF,,C067955,Oenanthe hispanica,Lund,CanMove,,0.8,leg harness|material:cord|attachment:tubes,tag-retrieval,
+XEB9,,C067960,Oenanthe hispanica,Lund,CanMove,,0.8,leg harness|material:cord|attachment:tubes,tag-retrieval,

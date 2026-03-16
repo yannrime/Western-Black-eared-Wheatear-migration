@@ -1,0 +1,7 @@
+ring_number,tag_id,observation_type,datetime,latitude,longitude,location_name,device_status,observer,catching_method,age_class,sex,condition,mass,wing_length,additional_metric,observation_comments
+C099312,XEB4,equipment,2024-08-05T00:00:00Z,41.834404,1.318261,Biosca,present,Marc Illa,M,4,M,alive,20.7,,,
+C067955,XEBF,equipment,2024-07-24T00:00:00Z,41.82946,1.326072,Biosca,present,Marc Illa,M,6,M,alive,18.8,,,
+C067960,XEB9,equipment,2024-07-24T00:00:00Z,41.842058,1.331805,Biosca,present,Marc Illa,M,6,M,alive,20.7,,,
+C099312,XEB4,retrieval,2025-07-09T00:00:00Z,41.834404,1.318261,Biosca,present,Marc Illa,M,6,M,alive,19.9,91,,
+C067955,XEBF,retrieval,2025-05-11T00:00:00Z,41.82946,1.326072,Biosca,present,Marc Illa,M,6,M,alive,17.9,93.5,,
+C067960,XEB9,retrieval,2025-05-25T00:00:00Z,41.842058,1.331805,Biosca,present,Marc Illa,M,6,M,alive,18.2,92.5,,
